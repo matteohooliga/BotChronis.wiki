@@ -1,6 +1,6 @@
 # Welcome to the Chronis Wiki / Bienvenue sur le Wiki de Chronis
 
-![Chronis Banner](https://via.placeholder.com/1000x200?text=Chronis+Bot+-+Service+&+RP+Manager)
+![Chronis Banner](https://media.discordapp.net/attachments/1323050091090677770/1448638676606124103/chronisbanner.png?ex=693bfd66&is=693aabe6&hm=5cc6eb55d67eb4d3048985ce34ebde73aa974cad676ce58d2418219736899de7&=&format=png&quality=lossless&width=550&height=233)
 
 > **Choose your language / Choisissez votre langue :**
 > * [🇬🇧 English Documentation](#-english-documentation)
